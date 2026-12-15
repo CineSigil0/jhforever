@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+.sealed{margin:0;min-height:100svh;background-color:#f9ede1;background-image:linear-gradient(90deg,#d4696510 50%,transparent 50%),linear-gradient(#d4696510 50%,transparent 50%);background-size:31px 31px;color:#4e302b;display:grid;place-items:center;font:16px/1.8 'PingFang SC','Microsoft Yahei',sans-serif}
+.sealed:before{content:'';position:fixed;inset:0;background:url(paper.svg);opacity:.09;pointer-events:none}
+.mail{width:min(1040px,90vw);padding:36px 0 30px}
+.mail article{position:relative;display:grid;grid-template-columns:55% 45%;align-items:center;padding:clamp(68px,7vw,92px) 5% 62px 2.5%;border:8px solid transparent;background:linear-gradient(#fffbf1,#fff9ed) padding-box,repeating-linear-gradient(132deg,#c85252 0 16px,#fff8eb 16px 30px,#829ebf 30px 46px,#fff8eb 46px 60px) border-box;box-shadow:0 2px 2px #7a492629,0 18px 54px -15px #73381944;border-radius:6px}
+.mail article:before{content:'';position:absolute;inset:11px;border:1px solid #a65a3336;pointer-events:none}
+.mail header{position:absolute;inset:30px 36px auto;display:flex;justify-content:space-between;align-items:start;color:#a46e5b;font:600 11px Georgia,serif;letter-spacing:.24em;pointer-events:none}
+.mail header svg{width:clamp(98px,11vw,142px);transform:rotate(11deg);color:#b94d47;opacity:.81}
+.mail .brand,.mail footer{display:flex;gap:14px;align-items:center;color:#883f39;font:600 12px Georgia,serif;letter-spacing:.18em}
+.mail .brand{padding:0 5px 18px}.brand img{width:36px;transform:rotate(-9deg)}
+.mail i{width:35px;border-top:1px solid #c88778}
+.mail footer{justify-content:center;margin-top:26px;color:#986758;font-size:11px}
+.mail footer span{color:#be3940}
+.mail .illustration img{display:block;width:100%}
+.mail section{padding-left:11%;position:relative}
+.mail .dear{font:italic 24px Georgia,serif;color:#a56a53}
+.mail h1{font:900 clamp(40px,4.4vw,62px)/1.3 'Songti SC',STSong,serif;letter-spacing:.06em;margin:8px 0 15px}
+.mail h1 span{display:inline-block;font:400 .75em Georgia,serif;transform:rotate(13deg);color:#c5454f;margin-left:.15em}
+.mail p{margin:0 0 28px;color:#775751;line-height:1.9;font-size:clamp(14px,1.32vw,16px)}
+.mail label{display:block;font-size:13px;color:#80443d;font-weight:600;margin:0 0 7px}
+.mail .entry{display:flex;gap:6px;padding:5px;background:#fffef9;border:1px solid #d8b4a3;border-radius:99px;box-shadow:0 3px 0 #f2e2d0}
+.mail input{border:0;background:none;padding:0 0 0 13px;min-width:0;width:100%;flex:1;font-size:16px;border-radius:20px;color:#4e302b}
+.mail input::placeholder{font-size:14px;color:#967d70}
+.mail button{flex:none;border:0;color:white;background:#b13340;font:bold 15px system-ui;padding:12px 20px;border-radius:28px;cursor:pointer}
+.mail button:hover{background:#932c37}
+.mail :focus-visible{outline:2px solid #c24c50;outline-offset:3px}
+.mail button:disabled{opacity:.6;cursor:wait}
+#status{font-size:12px;margin:12px 0 0;color:#89665c}
+#status.error{color:#ad2134}
+@media(max-width:760px){
+.mail{width:min(470px,92vw);padding:23px 0}.mail article{display:block;padding:38px 8% 32px;border-width:6px}.mail header{inset:22px 20px auto;font-size:8px}.mail header svg{width:75px}
+.mail .brand{padding-bottom:11px;font-size:10px}.brand img{width:29px}
+.mail .illustration img{width:min(96%,32svh,290px);margin:0 auto 12px}.mail section{padding:0;text-align:center}
+.mail .dear{font-size:18px}.mail h1{font-size:37px;margin:0 0 6px}.mail p{font-size:13px;margin-bottom:15px}
+.mail label{display:none}.mail .entry{padding:4px}.mail input{padding-left:8px}.mail button{padding:11px 15px;font-size:14px}
+.mail input::placeholder{font-size:13px}.mail footer{gap:8px;font-size:9px;margin-top:18px}
+}
