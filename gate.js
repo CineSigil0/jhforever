@@ -1,5 +1,10 @@
 'use strict';
 (() => {
+  // 防止刚切换 HTTPS 时，旧的边缘缓存仍直接返回 HTTP 首页。
+  if(location.protocol==='http:'&&['jhforever.love','www.jhforever.love','cinesigil0.github.io'].includes(location.hostname)){
+    location.replace('https://jhforever.love/');
+    return;
+  }
   const form=document.querySelector('form'), field=document.getElementById('pass');
   const status=document.getElementById('status'), btn=form.querySelector('button');
   const message=(text,error=false)=>{
